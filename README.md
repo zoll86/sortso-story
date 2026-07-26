@@ -70,9 +70,13 @@ across things, and you can write what's in them:
 - a **newspaper article**, a **letter**, a **diary**, a **notice board**
 - a landscape, a house, a character — described
 
-The rule for documents is a single sentence: **a document deepens the world, but
-decides nothing essential about the main plot.** That way it can never "break" the
-story, and anyone can write freely without overwriting others' work.
+The guideline for documents: **by default a document deepens the world without
+rewriting the main plot — so anyone can write freely without breaking the story or
+overwriting others' work.** But nothing is walled off. If a document is so good that
+the main story should bend toward it, then it can — we just decide that together,
+rather than letting the spine change on its own. Great ideas are welcome to reach
+all the way into the heart of the story; they simply pass through the same reading
+and shaping as everything else.
 
 ---
 
